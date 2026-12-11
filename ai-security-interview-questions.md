@@ -1749,6 +1749,4 @@ def handle_policy_question(question):
 - **Treat a chatbot’s statements as binding company communications in your risk model**, not as a disclaimed, best-effort tool — a “for informational purposes only, not a guarantee” disclaimer buried in terms of service has repeatedly failed to shield companies from liability for confidently-stated, specific factual claims a reasonable customer relied on; the technical fix (grounding + refusal) is more durable than the legal disclaimer.
 - **Monitor for and rapidly correct policy drift** — even a grounded system fails if the underlying policy database isn’t kept in sync with the actual, current company policy, so this needs an operational owner and update process, not just a one-time RAG integration.
 
----
 
-*Contributions welcome — add real interview questions/scenarios you’ve encountered via PR.*
